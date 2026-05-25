@@ -1,1 +1,1 @@
-windows端wifi版
+河南工业大学校园网自动认证windows端wifi版
